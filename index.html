@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Motors | Quality SUVs, Sedans &amp; Electric Vehicles</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-bar">
+      <a href="index.html" class="brand-logo">Apex <span>Motors</span></a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav id="primary-nav" class="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <h1 id="hero-heading">Drive With Confidence at Apex Motors</h1>
+          <p>Explore inspected SUVs, refined sedans, and modern electric vehicles with transparent pricing and straightforward financing.</p>
+          <div class="hero-actions">
+            <a href="#inventory" class="btn btn-primary">Browse Vehicles</a>
+            <a href="contact.html" class="btn btn-outline">Book a Test Drive</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero-showroom.jpg" alt="Modern car dealership showroom with vehicles on display">
+        </div>
+      </div>
+    </section>
+
+    <section id="inventory" class="section" aria-labelledby="inventory-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="inventory-heading">Featured Inventory</h2>
+          <p>Filter by vehicle type to compare three curated models in each category.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter vehicles by category">
+          <button type="button" class="filter-btn active" data-filter="all">All (9)</button>
+          <button type="button" class="filter-btn" data-filter="suv">SUVs (3)</button>
+          <button type="button" class="filter-btn" data-filter="sedan">Sedans (3)</button>
+          <button type="button" class="filter-btn" data-filter="electric">Electric (3)</button>
+        </div>
+
+        <div class="car-grid">
+          <!-- SUVs (3) -->
+          <article class="car-card" data-category="suv">
+            <img src="images/suv-trailblazer.jpg" alt="2025 Apex Trailblazer midsize SUV parked outdoors">
+            <div class="car-card-body">
+              <span class="car-badge">SUV</span>
+              <h3>2025 Apex Trailblazer</h3>
+              <p class="car-specs">AWD &bull; Automatic &bull; 28 MPG combined</p>
+              <div class="car-footer">
+                <span class="car-price">$34,900</span>
+                <a href="contact.html" class="btn btn-outline">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-category="suv">
+            <img src="images/suv-crosstrek.jpg" alt="2024 Horizon Crosstrek compact SUV on a scenic road">
+            <div class="car-card-body">
+              <span class="car-badge">SUV</span>
+              <h3>2024 Horizon Crosstrek</h3>
+              <p class="car-specs">AWD &bull; Automatic &bull; 30 MPG combined</p>
+              <div class="car-footer">
+                <span class="car-price">$28,500</span>
+                <a href="contact.html" class="btn btn-outline">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-category="suv">
+            <img src="images/suv-explorer.jpg" alt="2025 Summit Explorer three-row family SUV">
+            <div class="car-card-body">
+              <span class="car-badge">SUV</span>
+              <h3>2025 Summit Explorer</h3>
+              <p class="car-specs">4WD &bull; 7 Seats &bull; 24 MPG combined</p>
+              <div class="car-footer">
+                <span class="car-price">$42,200</span>
+                <a href="contact.html" class="btn btn-outline">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sedans (3) -->
+          <article class="car-card" data-category="sedan">
+            <img src="images/sedan-velocity.jpg" alt="2025 Velocity GT4 sporty sedan in metallic silver">
+            <div class="car-card-body">
+              <span class="car-badge">Sedan</span>
+              <h3>2025 Velocity GT4</h3>
+              <p class="car-specs">FWD &bull; Turbo &bull; 34 MPG combined</p>
+              <div class="car-footer">
+                <span class="car-price">$27,400</span>
+                <a href="contact.html" class="btn btn-outline">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-category="sedan">
+            <img src="images/sedan-prestige.jpg" alt="2024 Prestige Executive luxury sedan in dark blue">
+            <div class="car-card-body">
+              <span class="car-badge">Sedan</span>
+              <h3>2024 Prestige Executive</h3>
+              <p class="car-specs">AWD &bull; Hybrid &bull; 44 MPG combined</p>
+              <div class="car-footer">
+                <span class="car-price">$36,800</span>
+                <a href="contact.html" class="btn btn-outline">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-category="sedan">
+            <img src="images/sedan-metro.jpg" alt="2025 Metro Touring compact commuter sedan">
+            <div class="car-card-body">
+              <span class="car-badge">Sedan</span>
+              <h3>2025 Metro Touring</h3>
+              <p class="car-specs">FWD &bull; Automatic &bull; 36 MPG combined</p>
+              <div class="car-footer">
+                <span class="car-price">$23,900</span>
+                <a href="contact.html" class="btn btn-outline">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Electric (3) -->
+          <article class="car-card" data-category="electric">
+            <img src="images/ev-volt.jpg" alt="2025 Volt E-Drive electric crossover in white">
+            <div class="car-card-body">
+              <span class="car-badge">Electric</span>
+              <h3>2025 Volt E-Drive</h3>
+              <p class="car-specs">RWD &bull; 290 mi range &bull; Fast charge</p>
+              <div class="car-footer">
+                <span class="car-price">$38,600</span>
+                <a href="contact.html" class="btn btn-outline">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-category="electric">
+            <img src="images/ev-ion.jpg" alt="2025 Ion Pulse EV sleek electric fastback">
+            <div class="car-card-body">
+              <span class="car-badge">Electric</span>
+              <h3>2025 Ion Pulse EV</h3>
+              <p class="car-specs">AWD &bull; 315 mi range &bull; Dual motor</p>
+              <div class="car-footer">
+                <span class="car-price">$44,500</span>
+                <a href="contact.html" class="btn btn-outline">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-category="electric">
+            <img src="images/ev-aero.jpg" alt="2024 Aero Zero compact electric city car">
+            <div class="car-card-body">
+              <span class="car-badge">Electric</span>
+              <h3>2024 Aero Zero</h3>
+              <p class="car-specs">FWD &bull; 255 mi range &bull; City agile</p>
+              <div class="car-footer">
+                <span class="car-price">$31,200</span>
+                <a href="contact.html" class="btn btn-outline">Inquire</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="why-heading">Why Buy From Apex Motors</h2>
+          <p>Every vehicle goes through a multi-point inspection before it reaches our lot.</p>
+        </div>
+        <div class="card-grid">
+          <article class="info-card">
+            <h3>120-Point Inspection</h3>
+            <p>Brakes, tires, battery health, suspension, and electronics are checked by certified technicians.</p>
+          </article>
+          <article class="info-card">
+            <h3>Clear Upfront Pricing</h3>
+            <p>No hidden dealer add-ons. Every listed price is easy to review before you visit.</p>
+          </article>
+          <article class="info-card">
+            <h3>Flexible Financing &amp; Trade-Ins</h3>
+            <p>Compare competitive loan terms or apply your current vehicle's value toward your next car.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Apex Motors</h2>
+          <p>Reliable SUVs, sedans, and electric vehicles backed by honest service.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Showroom Hours</h3>
+          <p>Mon - Fri: 9:00 AM - 6:30 PM<br>Sat: 10:00 AM - 4:00 PM<br>Sun: Closed</p>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; 2026 Apex Motors. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

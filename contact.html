@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dealership Services | Apex Motors</title>
+  <title>Contact Us | Apex Motors</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,72 +19,73 @@
         <ul class="nav-list">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="services.html" class="active" aria-current="page">Services</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="page-banner" aria-labelledby="services-banner-heading">
+    <section class="page-banner" aria-labelledby="contact-banner-heading">
       <div class="container">
-        <h1 id="services-banner-heading">Our Services</h1>
-        <p>Financing options, fair trade-in appraisals, and full-service vehicle care under one roof.</p>
+        <h1 id="contact-banner-heading">Contact Apex Motors</h1>
+        <p>Schedule a test drive, ask about a vehicle, or request a trade-in estimate.</p>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="core-services-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="core-services-heading">How We Support Your Drive</h2>
-          <p>Explore practical services designed to keep ownership smooth from day one.</p>
-        </div>
-        <div class="card-grid">
-          <article class="info-card">
-            <h3>Auto Financing</h3>
-            <p>We work with trusted lenders to offer clear monthly payment plans tailored to your budget.</p>
-            <ul class="check-list">
-              <li>Flexible loan terms</li>
-              <li>Transparent rate breakdown</li>
-              <li>Quick pre-visit estimates</li>
-            </ul>
-          </article>
+    <section class="section" aria-labelledby="contact-section-heading">
+      <div class="container contact-layout">
+        <article class="contact-form">
+          <h2 id="contact-section-heading">Send Us a Message</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input type="text" id="full-name" name="fullName" placeholder="Alex Morgan" required minlength="2">
+              <span class="field-error" id="name-error" aria-live="polite"></span>
+            </div>
 
-          <article class="info-card">
-            <h3>Trade-In Appraisals</h3>
-            <p>Bring in your current vehicle for an honest evaluation you can apply directly toward your next car.</p>
-            <ul class="check-list">
-              <li>Condition and market review</li>
-              <li>Same-day trade-in credit</li>
-              <li>Simple title transfer help</li>
-            </ul>
-          </article>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="alex@example.com" required>
+              <span class="field-error" id="email-error" aria-live="polite"></span>
+            </div>
 
-          <article class="info-card">
-            <h3>Maintenance &amp; EV Care</h3>
-            <p>Keep your SUV, sedan, or electric vehicle running reliably with scheduled servicing and diagnostics.</p>
-            <ul class="check-list">
-              <li>Oil changes, brakes, and tire care</li>
-              <li>High-voltage &amp; battery checks</li>
-              <li>Seasonal safety inspections</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
+            <div class="form-group">
+              <label for="interest">Vehicle or Service Interest</label>
+              <select id="interest" name="interest">
+                <option value="general">General Inquiry</option>
+                <option value="suv">SUVs</option>
+                <option value="sedan">Sedans</option>
+                <option value="electric">Electric Vehicles</option>
+                <option value="financing">Financing &amp; Trade-In</option>
+                <option value="service">Maintenance &amp; Service</option>
+              </select>
+            </div>
 
-    <section class="section section-alt" aria-labelledby="warranty-heading">
-      <div class="container two-col-grid">
-        <div>
-          <img src="images/service-workshop.jpg" alt="Automotive technician inspecting a vehicle in a clean service bay">
-        </div>
-        <div>
-          <h2 id="warranty-heading">Protection Plans &amp; Test Drives</h2>
-          <p>Every purchase includes a clear overview of vehicle history, inspection results, and optional extended coverage for added peace of mind.</p>
-          <p>Want to experience a model in person or ask about trade-in values? Reach out to schedule an appointment.</p>
-          <a href="contact.html" class="btn btn-primary">Schedule a Visit</a>
-        </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us which vehicle or service you are interested in..." required minlength="10"></textarea>
+              <span class="field-error" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </article>
+
+        <article class="info-card">
+          <h2>Visit Our Showroom</h2>
+          <p><strong>Address:</strong><br>450 Harborview Drive, Suite 100</p>
+          <p><strong>Phone:</strong><br>(555) 234-8910</p>
+          <p><strong>Email:</strong><br>sales@apexmotors-demo.com</p>
+          <h3>Hours of Operation</h3>
+          <ul class="check-list">
+            <li>Monday - Friday: 9:00 AM - 6:30 PM</li>
+            <li>Saturday: 10:00 AM - 4:00 PM</li>
+            <li>Sunday: Closed</li>
+          </ul>
+        </article>
       </div>
     </section>
   </main>
